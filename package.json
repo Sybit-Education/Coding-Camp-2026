@@ -35,7 +35,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@tsconfig/node24": "^24.0.6",
     "@types/jsdom": "^30.0.0",
-    "@types/leaflet": "^1.9.22",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vue/test-utils": "^2.6.0",
